@@ -108,19 +108,10 @@ result = pipeline.validate(
 - Risk@Coverage curves
 - Cost per query
 - Latency measurements
-- Inter-rater agreement (Fleiss' κ)
-
-## Timeline
-
-- **9/20-9/26**: Pipeline implementation
-- **9/27-10/03**: Initial experiments
-- **10/04-10/10**: Full ablations
-- **10/20**: Mid-term report
-- **12/01**: Final presentation
 
 ## Contributing
 
-This is an academic research project. For questions or collaboration, contact:
+This is a research project. For questions or collaboration, contact:
 - Ashutosh Deorukhkar: a.deorukhkar@wustl.edu
 - Austin Perez: a.m.perez@wustl.edu
 
