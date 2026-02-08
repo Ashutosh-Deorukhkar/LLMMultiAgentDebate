@@ -1,6 +1,6 @@
 # Checking the Checker: Reducing Hallucinations via a Panel-of-LLMs Inference Pipeline
 
-**Authors**: Austin Perez, Ashutosh Deorukhkar
+**Authors**: Ashutosh Deorukhkar, Austin Perez
 
 ## Project Overview
 This project implements a panel-of-LLMs validation pipeline to reduce hallucinations at inference time. The system uses one LLM to answer queries and a panel of diverse LLMs to independently validate those answers, using inter-model agreement as a signal for factual accuracy.
@@ -121,8 +121,8 @@ result = pipeline.validate(
 ## Contributing
 
 This is an academic research project. For questions or collaboration, contact:
-- Austin Perez: a.m.perez@wustl.edu
 - Ashutosh Deorukhkar: a.deorukhkar@wustl.edu
+- Austin Perez: a.m.perez@wustl.edu
 
 ## License
 
