@@ -1,11 +1,8 @@
 # Checking the Checker: Reducing Hallucinations via a Panel-of-LLMs Inference Pipeline
 
-**Course**: CSE 5610: Large Language Models  
-**Instructor**: Professor Jiaxin Huang  
 **Authors**: Austin Perez, Ashutosh Deorukhkar
 
 ## Project Overview
-
 This project implements a panel-of-LLMs validation pipeline to reduce hallucinations at inference time. The system uses one LLM to answer queries and a panel of diverse LLMs to independently validate those answers, using inter-model agreement as a signal for factual accuracy.
 
 ## Features
